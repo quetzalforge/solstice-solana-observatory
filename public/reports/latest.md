@@ -1,15 +1,15 @@
 # Solstice — Solana Ecosystem Pulse
 
-Generated: 2026-12-07T02:37:41.285044Z
+Generated: 2026-12-07T13:42:52.931339Z
 
 ## Network
 
 | Metric | Value |
 | --- | ---: |
 | Health | ok |
-| Slot | 478,420,384.00 |
-| Epoch | 1,107.00 (45.46%) |
-| TPS | 1,369.87 |
+| Slot | 478,607,783.00 |
+| Epoch | 1,107.00 (88.84%) |
+| TPS | 1,578.47 |
 | Slot time | 212.77 ms |
 
 ## Validators
@@ -24,10 +24,10 @@ Generated: 2026-12-07T02:37:41.285044Z
 
 | Metric | Value |
 | --- | ---: |
-| SOL price | 61.47 USD |
-| Solana TVL | 4,168,040,672.52 USD |
-| Stablecoin supply | 11,987,107,218.51 USD |
-| DEX volume (24h) | 1,729,372,367.45 USD |
+| SOL price | 60.98 USD |
+| Solana TVL | 4,200,442,599.90 USD |
+| Stablecoin supply | 12,342,404,777.33 USD |
+| DEX volume (24h) | 1,201,280,823.45 USD |
 
 ## Signals
 
