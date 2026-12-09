@@ -1,192 +1,188 @@
 {
-  "generatedAt": "2026-12-09T01:54:25.922953Z",
+  "generatedAt": "2026-12-09T14:59:28.914581Z",
   "network": {
     "health": "ok",
     "version": "4.5.0-rc.1",
-    "slot": 479218159,
+    "slot": 479438879,
     "epoch": 1109,
-    "epochProgress": 30.129398148148145,
-    "tps": 1394.65,
-    "nonVoteTps": 1394.65,
-    "averageTps": 1693.4466666666667,
-    "slotTimeMs": 216.60649819494586,
-    "transactionCount": 570382549726,
-    "circulatingSupply": 593866229.2507943
+    "epochProgress": 81.22199074074075,
+    "tps": 2102.75,
+    "nonVoteTps": 2102.75,
+    "averageTps": 1990.4375,
+    "slotTimeMs": 215.05376344086022,
+    "transactionCount": 570443589535,
+    "circulatingSupply": 593866061.5209236
   },
   "validators": {
-    "active": 636,
-    "delinquent": 38,
-    "delinquentPercent": 5.637982195845697,
-    "activeStakeSol": 412608777.6263301
+    "active": 635,
+    "delinquent": 39,
+    "delinquentPercent": 5.786350148367952,
+    "activeStakeSol": 412571480.60329384
   },
   "economics": {
-    "solPrice": 60.0125526,
-    "priceChange7d": -18.090016996175834,
-    "tvl": 4169383556.125537,
-    "tvlChange7d": -11.908201262319432,
-    "stablecoinSupply": 13026525770.438015,
-    "dexVolume24h": 1269125636.87,
-    "dexChange1d": -11.67,
-    "dexChange7d": -3.45
+    "solPrice": 62.83,
+    "priceChange7d": -18.19991293479725,
+    "tvl": 4252860136.72483,
+    "tvlChange7d": -10.13670320228453,
+    "stablecoinSupply": 12905337542.708538,
+    "dexVolume24h": 1036976771.0400001,
+    "dexChange1d": -27.83,
+    "dexChange7d": -21.11
   },
   "trends": {
     "tps": [
       {
-        "timestamp": 1796781199,
-        "value": 1346.4166666666667
+        "timestamp": 1796828303,
+        "value": 1724.2333333333333
       },
       {
-        "timestamp": 1796781199,
-        "value": 1340.8
+        "timestamp": 1796828303,
+        "value": 2954.9333333333334
       },
       {
-        "timestamp": 1796781199,
-        "value": 1371.6333333333334
+        "timestamp": 1796828303,
+        "value": 2862.9166666666665
       },
       {
-        "timestamp": 1796781199,
-        "value": 1375.5166666666667
+        "timestamp": 1796828303,
+        "value": 2457.866666666667
       },
       {
-        "timestamp": 1796781199,
-        "value": 1619.9666666666667
+        "timestamp": 1796828303,
+        "value": 2165.616666666667
       },
       {
-        "timestamp": 1796781199,
-        "value": 2084.9333333333334
+        "timestamp": 1796828303,
+        "value": 2263.3333333333335
       },
       {
-        "timestamp": 1796781199,
-        "value": 2584.0833333333335
+        "timestamp": 1796828303,
+        "value": 2379.4666666666667
       },
       {
-        "timestamp": 1796781199,
-        "value": 1901.3333333333333
+        "timestamp": 1796828303,
+        "value": 2674.85
       },
       {
-        "timestamp": 1796781199,
-        "value": 1752.75
+        "timestamp": 1796828303,
+        "value": 2160.116666666667
       },
       {
-        "timestamp": 1796781199,
-        "value": 2068.1833333333334
+        "timestamp": 1796828303,
+        "value": 2151.35
       },
       {
-        "timestamp": 1796781199,
-        "value": 1535.9166666666667
+        "timestamp": 1796828303,
+        "value": 2825.883333333333
       },
       {
-        "timestamp": 1796781199,
-        "value": 1573.1166666666666
+        "timestamp": 1796828303,
+        "value": 2450.733333333333
       },
       {
-        "timestamp": 1796781199,
-        "value": 1454.8666666666666
+        "timestamp": 1796828303,
+        "value": 2546.0666666666666
       },
       {
-        "timestamp": 1796781199,
-        "value": 1381.5
+        "timestamp": 1796828303,
+        "value": 2326.5666666666666
       },
       {
-        "timestamp": 1796781199,
-        "value": 1411.2166666666667
+        "timestamp": 1796828303,
+        "value": 2278.75
       },
       {
-        "timestamp": 1796781199,
-        "value": 1384.2666666666667
+        "timestamp": 1796828303,
+        "value": 1973.6
       },
       {
-        "timestamp": 1796781199,
-        "value": 1334.25
+        "timestamp": 1796828303,
+        "value": 2302.6
       },
       {
-        "timestamp": 1796781199,
-        "value": 1177.1333333333334
+        "timestamp": 1796828303,
+        "value": 2292.0333333333333
       },
       {
-        "timestamp": 1796781199,
-        "value": 1166.5166666666667
+        "timestamp": 1796828303,
+        "value": 2442.766666666667
       },
       {
-        "timestamp": 1796781199,
-        "value": 1242.6333333333334
+        "timestamp": 1796828303,
+        "value": 2345.65
       },
       {
-        "timestamp": 1796781199,
-        "value": 1544.25
+        "timestamp": 1796828303,
+        "value": 2372.5833333333335
       },
       {
-        "timestamp": 1796781199,
-        "value": 1509.3666666666666
+        "timestamp": 1796828303,
+        "value": 1986.7
       },
       {
-        "timestamp": 1796781199,
-        "value": 1499.7333333333333
+        "timestamp": 1796828303,
+        "value": 2318.5666666666666
       },
       {
-        "timestamp": 1796781199,
-        "value": 1534.35
+        "timestamp": 1796828303,
+        "value": 2607.5
       },
       {
-        "timestamp": 1796781199,
-        "value": 1304.9333333333334
+        "timestamp": 1796828303,
+        "value": 2275.0333333333333
       },
       {
-        "timestamp": 1796781199,
-        "value": 1178.6333333333334
+        "timestamp": 1796828303,
+        "value": 2280.4333333333334
       },
       {
-        "timestamp": 1796781199,
-        "value": 1498.25
+        "timestamp": 1796828303,
+        "value": 1923.25
       },
       {
-        "timestamp": 1796781199,
-        "value": 1621.9666666666667
+        "timestamp": 1796828303,
+        "value": 2040.85
       },
       {
-        "timestamp": 1796781199,
-        "value": 1158.7166666666667
+        "timestamp": 1796828303,
+        "value": 2243.0333333333333
       },
       {
-        "timestamp": 1796781199,
-        "value": 1394.65
+        "timestamp": 1796828303,
+        "value": 2102.75
       }
     ],
     "solPrice": [
       {
-        "timestamp": 1796176476,
-        "value": 72.0913347
+        "timestamp": 1796223564,
+        "value": 72.245325634
       },
       {
-        "timestamp": 1796262852,
-        "value": 71.26116925
+        "timestamp": 1796309956,
+        "value": 66.2817843
       },
       {
-        "timestamp": 1796349240,
-        "value": 68.8472334
+        "timestamp": 1796396344,
+        "value": 64.98092706338386
       },
       {
-        "timestamp": 1796435637,
-        "value": 55.29927896590386
+        "timestamp": 1796482738,
+        "value": 55.19161315202349
       },
       {
-        "timestamp": 1796522042,
-        "value": 58.12270680296218
+        "timestamp": 1796569179,
+        "value": 61.010665406709904
       },
       {
-        "timestamp": 1796608438,
-        "value": 60.640570699066586
+        "timestamp": 1796655569,
+        "value": 60.8867986
       },
       {
-        "timestamp": 1796694847,
-        "value": 59.05
+        "timestamp": 1796741987,
+        "value": 59.096739269151236
       }
     ],
     "dexVolume": [
-      {
-        "timestamp": 1794182400,
-        "value": 1498488806.9400003
-      },
       {
         "timestamp": 1794268800,
         "value": 1350089529.2
@@ -301,7 +297,11 @@
       },
       {
         "timestamp": 1796688000,
-        "value": 414666749.03999996
+        "value": 1036976771.0400001
+      },
+      {
+        "timestamp": 1796774400,
+        "value": 1037895462.75
       }
     ],
     "tvl": [
@@ -419,11 +419,11 @@
       },
       {
         "timestamp": 1796688000,
-        "value": 4140640985
+        "value": 4108922256
       },
       {
         "timestamp": 1796774400,
-        "value": 4142358192
+        "value": 4225659698
       }
     ]
   },
@@ -431,7 +431,7 @@
     {
       "level": "critical",
       "title": "Validator delinquency elevated",
-      "detail": "5.64% of vote accounts are delinquent."
+      "detail": "5.79% of vote accounts are delinquent."
     }
   ],
   "sources": [
@@ -440,49 +440,49 @@
       "label": "DefiLlama DEX Volume",
       "url": "https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true&dataType=dailyVolume",
       "status": "live",
-      "latencyMs": 972
+      "latencyMs": 1008
     },
     {
       "id": "price",
       "label": "DefiLlama Price",
       "url": "https://coins.llama.fi/prices/current/coingecko:solana",
       "status": "live",
-      "latencyMs": 660
+      "latencyMs": 702
     },
     {
       "id": "price_history",
       "label": "DefiLlama Price History",
-      "url": "https://coins.llama.fi/chart/coingecko:solana?start=1796176459&span=7&period=1d",
+      "url": "https://coins.llama.fi/chart/coingecko:solana?start=1796223563&span=7&period=1d",
       "status": "live",
-      "latencyMs": 675
+      "latencyMs": 278
     },
     {
       "id": "rpc",
       "label": "Solana RPC",
       "url": "https://api.mainnet-beta.solana.com",
       "status": "live",
-      "latencyMs": 6521
+      "latencyMs": 5152
     },
     {
       "id": "stables",
       "label": "DefiLlama Stablecoins",
       "url": "https://stablecoins.llama.fi/stablecoinchains",
       "status": "live",
-      "latencyMs": 639
+      "latencyMs": 112
     },
     {
       "id": "tvl",
       "label": "DefiLlama TVL",
       "url": "https://api.llama.fi/v2/chains",
       "status": "live",
-      "latencyMs": 117
+      "latencyMs": 153
     },
     {
       "id": "tvl_history",
       "label": "DefiLlama TVL History",
       "url": "https://api.llama.fi/v2/historicalChainTvl/Solana",
       "status": "live",
-      "latencyMs": 667
+      "latencyMs": 694
     }
   ]
 }
