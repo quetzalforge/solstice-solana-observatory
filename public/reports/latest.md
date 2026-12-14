@@ -1,37 +1,37 @@
 # Solstice — Solana Ecosystem Pulse
 
-Generated: 2026-12-13T10:01:20.459892Z
+Generated: 2026-12-14T01:58:36.739094Z
 
 ## Network
 
 | Metric | Value |
 | --- | ---: |
 | Health | ok |
-| Slot | 480,966,760.00 |
-| Epoch | 1,113.00 (34.90%) |
-| TPS | 1,065.08 |
-| Slot time | 216.61 ms |
+| Slot | 481,234,149.00 |
+| Epoch | 1,113.00 (96.79%) |
+| TPS | 1,355.93 |
+| Slot time | 214.29 ms |
 
 ## Validators
 
 | Metric | Value |
 | --- | ---: |
-| Active | 639.00 |
-| Delinquent | 43.00 |
-| Delinquent share | 6.30% |
+| Active | 638.00 |
+| Delinquent | 44.00 |
+| Delinquent share | 6.45% |
 
 ## Economics
 
 | Metric | Value |
 | --- | ---: |
-| SOL price | 57.91 USD |
-| Solana TVL | 4,061,289,103.73 USD |
-| Stablecoin supply | 12,871,587,119.20 USD |
-| DEX volume (24h) | 888,286,320.38 USD |
+| SOL price | 56.99 USD |
+| Solana TVL | 4,037,716,178.59 USD |
+| Stablecoin supply | 12,882,425,140.11 USD |
+| DEX volume (24h) | 675,509,091.31 USD |
 
 ## Signals
 
-- **CRITICAL — Validator delinquency elevated:** 6.30% of vote accounts are delinquent.
+- **CRITICAL — Validator delinquency elevated:** 6.45% of vote accounts are delinquent.
 
 ## Source health
 
